@@ -19,11 +19,7 @@ public class Pokemoon {
 
     @Override
     public String toString(){
-        return m_name+
-        "\n| Points de vie : "+m_life.getPV()+"/"+m_life.getPvMax()+
-        "\n| Puissance : "+m_powerAtt.getPower()+
-        "\n| Type : "+m_affinite.toString()+
-        "\n| Affinité : "+m_affinite.getAvantage()+"\n\n";
+        return "nom : "+m_name+"\nvie : "+m_life.getPV()+"\npuissance : "+m_powerAtt.getPower()+"\ntype : "+m_affinite.toString();
     }
 
     public String getName(){
@@ -43,7 +39,7 @@ public class Pokemoon {
     }
 
     public String getElement(){
-        return m_affinite.toString();
+        return m_affinite.name();
     }
 
     public String getDesavantage(){
@@ -53,9 +49,8 @@ public class Pokemoon {
     /**
      * @param other le pokemoon qui est attaquer
      */
-    public String fight(Pokemoon other){
+    public void fight(Pokemoon other){
         int powerAttack = m_powerAtt.getAttackPower(m_affinite, other.m_affinite);
         other.m_life.takeDamage(powerAttack);
-        return m_name+" inflige "+powerAttack+" à "+other.m_name;
     }
 }

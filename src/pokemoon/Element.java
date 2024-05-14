@@ -1,10 +1,10 @@
 package pokemoon;
 
 enum Element {
-    EAU("EAU","FEU","TERRE"),
-    FEU("FEU","AIR","EAU"),
-    TERRE("TERRE","EAU","AIR"),
-    AIR("AIR","TERRE","FEU");
+    EAU("eau","feu","terre"),
+    FEU("feu","air","eau"),
+    TERRE("terre","eau","air"),
+    AIR("air","terre","feu");
 
     private String m_type;
     private String m_avantage;
